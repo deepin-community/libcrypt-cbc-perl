@@ -25,6 +25,7 @@ Package: libcrypt-cbc-perl
 Architecture: all
 Depends: ${misc:Depends},
          ${perl:Depends},
+         libcrypt-urandom-perl,
          libcrypt-pbkdf2-perl,
          libcrypt-rijndael-perl | libcrypt-blowfish-perl | libcrypt-des-perl | libcrypt-des-ede3-perl | libcrypt-cast5-perl,
          libcryptx-perl

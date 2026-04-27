@@ -1,0 +1,19 @@
+Index: github-libcrypt-cbc-perl-2814/lib/Crypt/CBC.pm
+===================================================================
+--- github-libcrypt-cbc-perl-2814.orig/lib/Crypt/CBC.pm
++++ github-libcrypt-cbc-perl-2814/lib/Crypt/CBC.pm
+@@ -774,7 +774,13 @@ sub _get_random_bytes {
+     read(F,$result,$length);
+     close F;
+   } else {
+-    $result = pack("C*",map {rand(256)} 1..$length);
++    eval {
++      require Crypt::URandom;
++      $result = Crypt::URandom::urandom($length);
++    };
++    if ($@) {
++      croak "Failed to get secure random bytes: $@";
++    }
+   }
+   # Clear taint and check length
+   $result =~ /^(.+)$/s;

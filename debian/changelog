@@ -1,3 +1,14 @@
+libcrypt-cbc-perl (3.04-3deepin1) unstable; urgency=medium
+
+  * Fix CVE-2025-2814: Use Crypt::URandom instead of insecure rand() for
+    random bytes  The _get_random_bytes function was using Perl's rand()
+    function as a fallback when /dev/urandom is not available. This is
+    cryptographically insecure. This patch replaces the fallback with
+    Crypt::URandom which provides cryptographically secure random bytes.
+    Also adds libcrypt-urandom-perl as a runtime dependency.
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 27 Apr 2026 19:10:11 +0800
+
 libcrypt-cbc-perl (3.04-3) unstable; urgency=medium
 
   * Add Breaks on libdancer-session-cookie-perl and libsession-storage-
