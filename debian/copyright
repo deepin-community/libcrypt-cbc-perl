@@ -4,13 +4,16 @@ Source: https://metacpan.org/release/Crypt-CBC
 Upstream-Contact: Lincoln Stein <lstein@cshl.org>
 
 Files: *
-Copyright: Lincoln Stein <lstein@cshl.org>
+Copyright: 1998-2025, Lincoln Stein <lstein@cshl.org>
 License: Artistic or GPL-1+
+Comment: Release 3.07 claims "This module is distributed under the ARTISTIC
+ LICENSE v2 using the same terms as Perl itself." which is incorrect, also
+ there are no signs of relicensing by the original copyright holder.
 
 Files: debian/*
 Copyright: 2002-2005, Gustavo Franco <stratus@debian.org>
  2005-2006, Krzysztof Krzyzaniak (eloy) <eloy@debian.org>
- 2006-2021, gregor herrmann <gregoa@debian.org>
+ 2006-2025, gregor herrmann <gregoa@debian.org>
  2012, Xavier Guimard <yadd@debian.org>
 License: Artistic or GPL-1+
 
